@@ -47,11 +47,12 @@ The element uses oUF's `debuff` colors table to apply colors to the sub-widgets.
   - `.noDispelAlpha` - alpha value for the widget when no dispellable debuffs are found. Defaults to 0 (number)[0-1]
 
 ## Callbacks and Overrides
-<a name="preupdate"></a>
+<a name="dispellable-preupdate"></a>
 **`:PreUpdate()`** - Called before the element has been updated.
 
 1. `self` - the Dispellable element
 ---
+<a name="dispellable-postupdate"></a>
 **`:PostUpdate(dispelType, texture, count, duration, expiration)`** - Called after the element has been updated.
 
 1. `self`       - the Dispellable element
@@ -61,16 +62,19 @@ The element uses oUF's `debuff` colors table to apply colors to the sub-widgets.
 5. `duration`   - the duration of the dispellable debuff in seconds (number?)
 6. `expiration` - the point in time when the debuff will expire. Can be compared to `GetTime()` (number?)
 ---
+<a name="dispellable-override"></a>
 **`:Override(event, unit)`** - Used to override the internal update function.
 
 1. `self`  - the Dispellable element
 2. `event` - the event triggering the update (string)
 3. `unit`  - the unit accompaning the event (string)
 ---
+<a name="dispelicon-updatetooltip"></a>
 **`.dispelIcon:UpdateTooltip()`** - Called to update the widget's tooltip.
 
 1. `self` - the dispelIcon sub-widget
 ---
+<a name="dispeltexture-updatecolor"></a>
 **`.dispelTexture:UpdateColor(dispelType, r, g, b, a)`** - Called to update the widget's color.
 
 1. `self`       - the dispelTexture sub-widget
