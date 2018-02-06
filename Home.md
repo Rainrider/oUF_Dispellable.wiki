@@ -50,35 +50,35 @@ The element uses oUF's `debuff` colors table to apply colors to the sub-widgets.
 
 **`:PreUpdate()`** - Called before the element has been updated.
 
-* `self` - the Dispellable element
+1. `self` - the Dispellable element
 ---
 **`:PostUpdate(dispelType, texture, count, duration, expiration)`** - Called after the element has been updated.
 
-* `self`       - the Dispellable element
-* `dispelType` - the type of the dispellable debuff (string?)['Curse', 'Disease', 'Magic', 'Poison']
-* `texture`    - the texture representing the debuff icon (number?)
-* `count`      - the stack count of the dispellable debuff (number?)
-* `duration`   - the duration of the dispellable debuff in seconds (number?)
-* `expiration` - the point in time when the debuff will expire. Can be compared to `GetTime()` (number?)
+1. `self`       - the Dispellable element
+2. `dispelType` - the type of the dispellable debuff (string?)['Curse', 'Disease', 'Magic', 'Poison']
+3. `texture`    - the texture representing the debuff icon (number?)
+4. `count`      - the stack count of the dispellable debuff (number?)
+5. `duration`   - the duration of the dispellable debuff in seconds (number?)
+6. `expiration` - the point in time when the debuff will expire. Can be compared to `GetTime()` (number?)
 ---
 **`:Override(event, unit)`** - Used to override the internal update function.
 
-* `self`  - the Dispellable element
-* `event` - the event triggering the update (string)
-* `unit`  - the unit accompaning the event (string)
+1. `self`  - the Dispellable element
+2. `event` - the event triggering the update (string)
+3. `unit`  - the unit accompaning the event (string)
 ---
 **`.dispelIcon:UpdateTooltip()`** - Called to update the widget's tooltip.
 
-* `self` - the dispelIcon sub-widget
+1. `self` - the dispelIcon sub-widget
 ---
 **`.dispelTexture:UpdateColor(dispelType, r, g, b, a)`** - Called to update the widget's color.
 
-* `self`       - the dispelTexture sub-widget
-* `dispelType` - the type of the dispellable debuff (string?)['Curse', 'Disease', 'Magic', 'Poison']
-* `r`          - the red color component (number)[0-1]
-* `g`          - the green color component (number)[0-1]
-* `b`          - the blue color component (number)[0-1]
-* `a`          - the alpha color component (number)[0-1]
+1. `self`       - the dispelTexture sub-widget
+2. `dispelType` - the type of the dispellable debuff (string?)['Curse', 'Disease', 'Magic', 'Poison']
+3. `r`          - the red color component (number)[0-1]
+4. `g`          - the green color component (number)[0-1]
+5. `b`          - the blue color component (number)[0-1]
+6. `a`          - the alpha color component (number)[0-1]
 
 ## Examples
 #### All supported widgets:
